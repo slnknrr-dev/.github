@@ -30,4 +30,13 @@ Building practical software through [research](https://github.com/slnknrr-dev/.p
 
 [resume/cv](https://github.com/search?q=user%3Aslnknrr-dev+path%3A**%2F*_CV.md&type=code)
 · [r&d](https://github.com/search?q=user%3Aslnknrr-dev+path%3A**%2F*_RND.md&type=code)
-· [gigs](https://slnknrr.xyz/)
+· [gigs](https://www.upwork.com/freelancers/~0194f559f30cfcdf62)
+
+<p align="right">
+  <a href="https://iams.kimigae.tech">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fiams.kimigae.tech&label=iams.kimigae.tech&up_message=UP&down_message=DOWN&up_color=brightgreen&down_color=red" alt="iams.kimigae.tech status">
+  </a>
+  <a href="https://batume.li">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fbatume.li&label=batume.li&up_message=UP&down_message=DOWN&up_color=brightgreen&down_color=red" alt="batume.li status">
+  </a>
+</p>
