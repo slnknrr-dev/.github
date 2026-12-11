@@ -29,7 +29,7 @@ Building practical software through [research](https://github.com/slnknrr-dev/.p
 <hr>
 
 [resume/cv](https://github.com/search?q=user%3Aslnknrr-dev+AND+path%3A**%2F*_CV.md&type=code)
-· [r&d](https://github.com/search?q=user%3Aslnknrr-dev+path%3A**%2F*_RND.md&type=code)
+· [r&d](https://github.com/search?q=user%3Aslnknrr-dev+AND+path%3A**%2F*_RND.md&type=code)
 · [gigs](https://www.upwork.com/freelancers/~0194f559f30cfcdf62)
 
 <p align="right">
