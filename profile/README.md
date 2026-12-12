@@ -28,9 +28,10 @@ Building practical software through [research](https://github.com/slnknrr-dev/.p
 
 <hr>
 
-[resume/cv](https://github.com/search?q=user%3Aslnknrr-dev+AND+path%3A**%2F*_CV.md+NOT+path%3A**%2F*_RU_CV.md+NOT+path%3A**%2F*_KA_CV.md&type=code)
-· [r&d](https://github.com/search?q=user%3Aslnknrr-dev+AND+path%3A**%2F*_RND.md+NOT+path%3A**%2F*_RU_RND.md+NOT+path%3A**%2F*_KA_RND.md&type=code)
-· [gigs](https://www.upwork.com/freelancers/~0194f559f30cfcdf62)
+[resume/cv](https://slnknrr-dev.github.io/public-link/resume-on-github)
+· [pdf](https://slnknrr-dev.github.io/public-link/resume.pdf)
+· [r&d](https://slnknrr-dev.github.io/public-link/research-on-github)
+· [gigs](https://slnknrr-dev.github.io/public-link/upwork)
 
 <p align="right">
   <a href="https://iams.kimigae.tech">
