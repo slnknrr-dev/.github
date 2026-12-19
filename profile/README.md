@@ -1,3 +1,5 @@
+> also known as slnknrr; the old github.com/slnknrr is not maintained
+
 I [design](https://github.com/slnknrr-dev/.profile/blob/main/README.md#design) and build software systems from [low-level primitives](https://github.com/search?q=owner%3Aslnknrr-dev+-lang-topic&type=repositories) to complete applications.
 
 Focused on backend engineering, systems architecture, runtimes, networking, storage, performance, and security.
